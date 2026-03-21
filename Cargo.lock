@@ -24,6 +24,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "deflate"
+version = "0.1.0"
+
+[[package]]
 name = "flate2"
 version = "1.1.9"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -37,6 +41,7 @@ dependencies = [
 name = "gzip_decoder"
 version = "0.1.0"
 dependencies = [
+ "deflate",
  "flate2",
 ]
 

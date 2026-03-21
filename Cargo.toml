@@ -5,3 +5,4 @@ edition = "2024"
 
 [dependencies]
 flate2 = "1"
+deflate = { path = "../deflate" }

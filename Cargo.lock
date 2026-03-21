@@ -26,6 +26,7 @@ dependencies = [
 [[package]]
 name = "deflate"
 version = "0.1.0"
+source = "git+https://github.com/akgats/deflate.git#669869826ba7111c19eb8fb30b01b50506138b00"
 
 [[package]]
 name = "flate2"

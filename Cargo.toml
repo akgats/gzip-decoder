@@ -5,4 +5,4 @@ edition = "2024"
 
 [dependencies]
 flate2 = "1"
-deflate = { path = "../deflate" }
+deflate = { git = "https://github.com/akgats/deflate.git" }
